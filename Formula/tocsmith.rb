@@ -3,8 +3,8 @@ class Tocsmith < Formula
 
   desc "Forge navigable, finished PDFs from printed tables of contents"
   homepage "https://github.com/SomerledDesign/TocSmith"
-  url "https://github.com/SomerledDesign/TocSmith/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "d78c3edca4f302fc231eb9429dde5d061421b56f74831426d10198e52041a6fb"
+  url "https://github.com/SomerledDesign/TocSmith/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "595d9a24d334002c8d491aa815da079d811110dbf29d108e8ccac7ec0506a7a5"
   license "GPL-3.0-or-later"
 
   depends_on "python@3.14"
@@ -20,8 +20,8 @@ class Tocsmith < Formula
   end
 
   resource "pypdf" do
-    url "https://files.pythonhosted.org/packages/4f/c2/e537e78a8282b51ed47031566be118debbc34c04782a9afd8739672eb07d/pypdf-6.18.1.tar.gz"
-    sha256 "2441fc839053745638d9b9ddb38ed66beed8d611f47a3036c9838fc4e3074dea"
+    url "https://files.pythonhosted.org/packages/1e/e1/ec8f4d155c997c45917153a5521e60d6ee6389d68abdcbc8e44e564caffc/pypdf-6.21.4.tar.gz"
+    sha256 "c8817e3f888d47a087872ded69812c1ef30cacb871d6e053e0c00bbaf0bc2163"
   end
 
   def install
@@ -30,7 +30,7 @@ class Tocsmith < Formula
   end
 
   test do
-    assert_match "TocSmith 1.1.0 (348)", shell_output("#{bin}/tocsmith --version")
+    assert_match "TocSmith 1.1.1 (349)", shell_output("#{bin}/tocsmith --version")
     assert_path_exists man1/"tocsmith.1"
 
     system libexec/"bin/python", "-c", <<~PYTHON
