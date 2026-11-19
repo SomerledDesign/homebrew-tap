@@ -20,8 +20,8 @@ class Tocsmith < Formula
   end
 
   resource "pypdf" do
-    url "https://files.pythonhosted.org/packages/4f/c2/e537e78a8282b51ed47031566be118debbc34c04782a9afd8739672eb07d/pypdf-6.18.1.tar.gz"
-    sha256 "2441fc839053745638d9b9ddb38ed66beed8d611f47a3036c9838fc4e3074dea"
+    url "https://files.pythonhosted.org/packages/1e/e1/ec8f4d155c997c45917153a5521e60d6ee6389d68abdcbc8e44e564caffc/pypdf-6.21.4.tar.gz"
+    sha256 "c8817e3f888d47a087872ded69812c1ef30cacb871d6e053e0c00bbaf0bc2163"
   end
 
   def install
