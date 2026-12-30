@@ -1,5 +1,7 @@
 # SomerledDesign Homebrew Tap
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 ## TocSmith
 
 Install TocSmith with:
